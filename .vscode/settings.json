@@ -1,0 +1,15 @@
+{
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    "python.testing.unittestArgs": [
+        "--verbosity=2",
+        "--pattern=test*.py",
+        "--top-level-directory=.",
+        "--start-directory=."
+    ],
+    "python.terminal.activateEnvironment": true,
+    "python.envFile": "${workspaceFolder}/.env",
+    "python.testing.pytestArgs": [
+        "store"
+    ]
+}
