@@ -11,5 +11,17 @@
     "python.envFile": "${workspaceFolder}/.env",
     "python.testing.pytestArgs": [
         "store"
-    ]
+    ],
+    
+    "python.analysis.packageIndexDepths": [
+        {
+            "name": "django",
+            "depth": 5,
+            "includeAllSymbols": true
+        }
+    ],
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.indexing": true,
+    "python.analysis.useLibraryCodeForTypes": true
+
 }

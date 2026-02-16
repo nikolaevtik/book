@@ -24,9 +24,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-(z$fs4i=i!mqzkk&!y2no-yos!$@ii6=(=2g*$w37e93blvof#'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["127.0.0.1", "localhost"]
 
 
 # Application definition
@@ -123,7 +123,8 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
-
+LOGIN_REDIRECT_URL = '/'  # Куда перенаправлять после успешного входа (например, на главную)
+LOGOUT_REDIRECT_URL = '/' # Куда перенаправлять после выхода (например, на главную)
 
 # if 'test' in sys.argv:
 #     DATABASES['default'] = {
