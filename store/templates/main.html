@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <base href="https://proproprogs.ru">
+    <title>About programming</title>
+
+</head>
+<body>
+    <ul>{% for u in users -%}
+        <li>{{ u.name}} {{ u.old}}
+        {% endfor -%}
+</body>
+</html>

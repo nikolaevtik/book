@@ -14,7 +14,9 @@ cars =[{'model':"audi", 'price':23000},
        {'model':"BMW", 'price':24000},
        ]
 
-tpl = "Total price {{ cs | sum(attribute='price')}}"
+# tpl = "Total price {{ cs | sum(attribute='price')}}"
+# tpl = "Total price {{ cs | random}}"
+tpl = "Total price {{ cs | replace('o','O')}}"
 # per ={'name':'Fedor', 'age': 25}
 # tm = Template("Hello, {{ p.name.upper() }}. Your age is {{p.age}}?")
 tm = Template(tpl)
